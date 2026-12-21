@@ -1,12 +1,23 @@
 <a href="https://akbarprasetio.github.io"><img src="assets/banner-ui.svg" width="100%" alt="Akbar Prasetio, front end developer, Bogor, Indonesia"></a>
 
-I'm an Informatics student at Telkom University, graduating in 2027. I spent last summer as a front end engineer intern at Urbansolv, building web products from staff attendance to a live 3D view of a building.
+# Hi, I'm Akbar Prasetio
+
+I'm a front end developer and Informatics student at Telkom University. I like turning sensor feeds, staff records and large datasets into screens people can use.
+
+**Open to front end roles, internships and projects.**
 
 <p>
   <a href="https://akbarprasetio.github.io"><img src="assets/btn-portfolio.svg" height="44" alt="See my portfolio"></a>&nbsp;
   <a href="https://www.linkedin.com/in/akbar-prasetio"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:akbarprasetio42@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
 </p>
+
+## About me
+
+- **Latest role:** front end engineer intern at Urbansolv, June to August 2026. I worked on four web products with Next.js and TypeScript.
+- **Final-year thesis:** diabetes detection with TabPFN and SHAP, in progress.
+- **On campus:** I managed and documented more than 300 student submissions for BPM HIMA IF.
+- **Graduating:** 2027.
 
 ## Selected work
 
