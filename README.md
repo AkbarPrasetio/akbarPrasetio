@@ -1,4 +1,4 @@
-<a href="https://akbarprasetio.github.io"><img src="assets/banner.svg" width="100%" alt="Akbar Prasetio, front end developer, Bogor, Indonesia"></a>
+<a href="https://akbarprasetio.github.io"><img src="assets/banner-ui.svg" width="100%" alt="Akbar Prasetio, front end developer, Bogor, Indonesia"></a>
 
 I'm an Informatics student at Telkom University, graduating in 2027. I spent last summer as a front end engineer intern at Urbansolv, building web products from staff attendance to a live 3D view of a building.
 
@@ -43,11 +43,53 @@ Methods and results are [on my portfolio](https://akbarprasetio.github.io/#data)
 
 ## Tools I use
 
-| Area | Tools |
-| :-- | :-- |
-| **Front end** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js |
-| **Mobile and backend** | Flutter, Laravel, REST API |
-| **Data** | Python, PySpark, SQL, MySQL, MariaDB |
-| **Also** | Java, C++, Dart, Git, Figma |
+<table>
+  <tr>
+    <td><b>Front end</b></td>
+    <td>
+      <img src="assets/tools/react.svg" height="36" alt="React">
+      <img src="assets/tools/nextjs.svg" height="36" alt="Next.js">
+      <img src="assets/tools/typescript.svg" height="36" alt="TypeScript">
+      <img src="assets/tools/javascript.svg" height="36" alt="JavaScript">
+      <img src="assets/tools/tailwind-css.svg" height="36" alt="Tailwind CSS">
+      <img src="assets/tools/threejs.svg" height="36" alt="Three.js">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile and backend</b></td>
+    <td>
+      <img src="assets/tools/flutter.svg" height="36" alt="Flutter">
+      <img src="assets/tools/laravel.svg" height="36" alt="Laravel">
+      <img src="assets/tools/rest-api.svg" height="36" alt="REST API">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="assets/tools/python.svg" height="36" alt="Python">
+      <img src="assets/tools/pyspark.svg" height="36" alt="PySpark">
+      <img src="assets/tools/sql.svg" height="36" alt="SQL">
+      <img src="assets/tools/mysql.svg" height="36" alt="MySQL">
+      <img src="assets/tools/mariadb.svg" height="36" alt="MariaDB">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Also</b></td>
+    <td>
+      <img src="assets/tools/java.svg" height="36" alt="Java">
+      <img src="assets/tools/cpp.svg" height="36" alt="C++">
+      <img src="assets/tools/dart.svg" height="36" alt="Dart">
+      <img src="assets/tools/git.svg" height="36" alt="Git">
+      <img src="assets/tools/figma.svg" height="36" alt="Figma">
+    </td>
+  </tr>
+</table>
 
 Certified in Azure AI Fundamentals (AI-900), Microsoft, March 2026.
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkbarPrasetio/akbarPrasetio/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AkbarPrasetio/akbarPrasetio/output/snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution graph">
+</picture>
